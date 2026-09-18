@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Timeglass — Assistance</title>
+<meta name="description" content="Aide et contact pour Timeglass : durées, renouvellement, photos, rappels, widget, Apple Watch, synchronisation iCloud et suppression des données.">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <img src="../assets/icon.png" alt="Icône de l’app Timeglass">
+    <span class="name">Timeglass</span>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="confidentialite.html">Confidentialité</a>
+      <a href="../support.html">English</a>
+    </nav>
+  </header>
+
+  <h1>Assistance</h1>
+  <p class="lead">Timeglass garde vos notes et photos le temps qu’il faut, sur iPhone, iPad et Apple Watch. Si quelque chose ne fonctionne pas, ou si vous avez une idée pour l’app, écrivez-nous.</p>
+
+  <div class="card">
+    <h2>Nous écrire</h2>
+    <p>Utilisez ce formulaire. Indiquez une adresse e-mail pour que nous puissions vous répondre.</p>
+    <form class="contact" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="765ba727-a142-42ca-9aef-b8ec6f0c8cf2">
+      <input type="hidden" name="subject" value="Timeglass — demande d’assistance">
+      <input type="hidden" name="from_name" value="Formulaire d’assistance Timeglass">
+      <input type="hidden" name="redirect" value="https://rodo79.github.io/timeglass/fr/merci.html">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+      <label>Votre nom
+        <input type="text" name="name" required autocomplete="name">
+      </label>
+      <label>Votre e-mail
+        <input type="email" name="email" required autocomplete="email">
+      </label>
+      <label>Votre message
+        <textarea name="message" required placeholder="Décrivez ce qui se passe, et sur quel appareil."></textarea>
+      </label>
+      <button type="submit">Envoyer le message</button>
+    </form>
+    <p class="muted small">Nous répondons en général sous deux jours ouvrés. Pour un bug, précisez votre appareil (par exemple iPhone 16), la version du système et, pour l’Apple Watch, le modèle de montre.</p>
+  </div>
+
+  <h2>Utiliser l’app</h2>
+
+  <div class="card">
+    <h3>Ajouter une note ou une photo</h3>
+    <p>Écrivez dans le champ en haut de la liste, choisissez une durée avec le bouton horloge, puis touchez <strong>Ajouter</strong>. Le bouton d’agrandissement à côté du champ ouvre un éditeur plus grand pour les textes longs. Les boutons appareil photo et photothèque permettent de garder une image ; le texte éventuellement saisi en devient la légende.</p>
+
+    <h3>Les durées</h3>
+    <p>Chaque élément dure 1 heure, 1 jour, 1 semaine ou 1 mois à partir de son ajout. Le temps restant s’affiche sous l’élément, et un badge orange <em>Expire bientôt</em> apparaît peu avant la fin. À l’échéance, l’élément et sa photo sont supprimés.</p>
+
+    <h3>Renouveler et changer la durée</h3>
+    <p>Glissez un élément vers la droite pour relancer son compte à rebours avec la même durée. Un appui long (ou un clic droit sur iPad) permet de changer la durée, de partager ou de supprimer. La nouvelle durée démarre aussitôt et sert aux renouvellements suivants.</p>
+
+    <h3>Les rappels</h3>
+    <p>Touchez le bouton réglages (roue dentée), puis activez <strong>Me prévenir avant expiration</strong>. Vous êtes prévenu 10 minutes avant pour une durée d’une heure, 1 heure avant pour un jour, et 1 jour avant pour une semaine ou un mois. Renouveler un élément reprogramme son rappel ; le supprimer l’annule.</p>
+
+    <h3>Le widget de l’écran d’accueil</h3>
+    <p>Maintenez le doigt sur l’écran d’accueil, touchez <strong>Modifier</strong> puis <strong>Ajouter un widget</strong>, et choisissez <strong>Timeglass</strong>. Le petit widget ouvre une nouvelle note ; le widget moyen permet aussi d’ouvrir directement l’appareil photo.</p>
+
+    <h3>Apple Watch</h3>
+    <p>Ouvrez Timeglass sur la montre, dictez ou saisissez une note, choisissez une durée et touchez <strong>Enregistrer</strong>. La note est conservée sur la montre et envoyée à votre iPhone dès qu’il est joignable ; la montre affiche <em>Transféré sur l’iPhone</em> une fois qu’elle est arrivée.</p>
+
+    <h3>iPad</h3>
+    <p>Glissez du texte, des liens ou des images depuis une autre app n’importe où sur la liste pour les ajouter avec la durée sélectionnée. Vous pouvez aussi faire glisser un élément de Timeglass vers une autre app.</p>
+  </div>
+
+  <h2>Questions fréquentes</h2>
+
+  <div class="card">
+    <h3>Un élément a disparu</h3>
+    <p>Sa durée est arrivée à son terme. Les éléments expirés sont supprimés définitivement, sur tous vos appareils, et ne peuvent pas être récupérés. Pour garder un élément plus longtemps, renouvelez-le ou choisissez une durée plus longue avant l’échéance.</p>
+
+    <h3>Je ne reçois pas les rappels</h3>
+    <p>Vérifiez que les rappels sont activés dans Timeglass (bouton réglages) et que les notifications sont autorisées dans Réglages → Notifications → Timeglass. Les rappels dont l’heure était déjà passée au moment de l’activation ne sont pas envoyés.</p>
+
+    <h3>Mes éléments n’apparaissent pas sur mon autre appareil</h3>
+    <p>Vérifiez que les deux appareils utilisent le même compte Apple, qu’iCloud est activé pour Timeglass et qu’ils sont connectés au réseau. La synchronisation se fait en arrière-plan et peut prendre quelques minutes ; ouvrir l’app l’accélère en général.</p>
+
+    <h3>Une note reste « En attente de transfert » sur ma montre</h3>
+    <p>La montre conserve la note jusqu’à ce que l’iPhone confirme sa réception. Rapprochez l’iPhone, déverrouillez-le et ouvrez Timeglass une fois : le transfert reprend tout seul. Vous pouvez aussi toucher <strong>Réessayer</strong> sur la montre. Si la note a expiré avant d’atteindre l’iPhone, la montre l’indique et elle n’est pas ajoutée.</p>
+
+    <h3>Comment supprimer mes données ?</h3>
+    <p>Supprimez les éléments dans l’app, ou supprimez l’app pour effacer tout ce qui est stocké sur l’appareil. Si vous utilisez la synchronisation iCloud, ouvrez aussi Réglages → votre nom → iCloud → Gérer le stockage du compte → Timeglass, et supprimez-y les données. Nous n’en détenons aucune copie : il n’y a donc rien à effacer de notre côté.</p>
+  </div>
+
+  <footer>
+    <p>Timeglass — <a href="index.html">Accueil</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="../support.html">English</a></p>
+  </footer>
+</div>
+</body>
+</html>
